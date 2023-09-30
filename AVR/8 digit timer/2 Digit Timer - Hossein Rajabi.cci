@@ -1,0 +1,6 @@
+VERSION:3 SOURCE_TIMESTAMP:5697B0BA
+NODE:I LEVEL:0 LINE:8 "D:\cvavr\inc\delay.h"
+NODE:I LEVEL:0 LINE:9 "D:\cvavr\inc\io.h"
+NODE:V LEVEL:0 LINE:13 "ref -> RAM:????"
+NODE:F LEVEL:0 LINE:15 "main(void)"
+NODE:F LEVEL:0 LINE:36 "display_ms(int num,unsigned char max_digit_count,unsigned char duration_ms)"
